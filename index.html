@@ -15,7 +15,7 @@ h1 {color : Red;}
 
 <h1>Meu Treino </h1>
 
-<button onclick ="alert(descanso)"> Ver Descanso </button>
+<button onclick ="alert(contardescanso)"> Ver Descanso </button>
 <h2>Segunda</h2>
 <p>Aquecimento | 3 min | 0:10 segundos de descanso</p>
 <p>Flexão Declinada | 4X10 | 90 segundos de descanso</p>
@@ -39,7 +39,11 @@ h1 {color : Red;}
 
 <script>
 let descanso = 90
-descanso = descanso -1
+
+Function contardescanso() {
+descanso = descanso -1;
+Alert(descanso);
+}
 </script>
 
 </body>

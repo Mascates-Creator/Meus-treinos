@@ -43,6 +43,7 @@ let descanso = 90
 
 function contarDescanso() {
 descanso = descanso -1;
+if (descanso < 0 ) {function contarDescanso()}
 document.getElementById("contarDescanso").textContent = descanso;
 }
 </script>

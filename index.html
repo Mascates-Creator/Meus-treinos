@@ -17,7 +17,6 @@ h1 {color : Red;}
 
 <button onclick ="contarDescanso()"> Ver Descanso </button>
 <p id="tempodedescanso">90</p>
-<document.getElementById("contarDescanso").textContent = "Descanse bem";> </document.getElementById>
 <h2>Segunda</h2>
 <p>Aquecimento | 3 min | 0:10 segundos de descanso</p>
 <p>Flexão Declinada | 4X10 | 90 segundos de descanso</p>
@@ -45,6 +44,7 @@ let descanso = 90
 function contarDescanso() {
 descanso = descanso -1;
 alert(descanso);
+document.getElementById("contarDescanso").textContent = "Descanse bem";
 }
 </script>
 

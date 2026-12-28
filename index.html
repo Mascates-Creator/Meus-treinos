@@ -15,7 +15,7 @@ h1 {color : Red;}
 
 <h1>Meu Treino </h1>
 
-<button onclick ="contarDescanso()"> Ver Descanso </button>
+<button onclick ="contarDescanso()"> Iniciar Descanso </button>
 <p id="contarDescanso">90</p>
 <h2>Segunda</h2>
 <p>Aquecimento | 3 min | 0:10 segundos de descanso</p>
@@ -45,8 +45,9 @@ function contarDescanso() {
 if (descanso > 0 ) {descanso = descanso -1;}
 document.getElementById("contarDescanso").textContent = descanso;
 }
-
+function iniciarDescanso(){
 setInterval (contarDescanso, 1000);
+}
 </script>
 
 </body>

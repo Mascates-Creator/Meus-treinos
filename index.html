@@ -40,6 +40,7 @@ h1 {color : Red;}
 
 <script>
 let descanso = 90
+let lembrete;
 
 function contarDescanso() {
 if (descanso > 0 ) {descanso = descanso -1;}
@@ -47,7 +48,8 @@ document.getElementById("contarDescanso").textContent = descanso;
 }
 function iniciarDescanso(){
 descanso = 90;
-setInterval (contarDescanso, 1000);
+clearInterval(lembrete);
+lembrete = setInterval (contarDescanso, 1000);
 }
 </script>
 
